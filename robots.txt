@@ -10,4 +10,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://iobit-driver-booster.github.io/sitemap.xml
+Sitemap: https://iobit-driver-booster-desktop.github.io/sitemap.xml
