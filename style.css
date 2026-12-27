@@ -1851,3 +1851,25 @@ html.js .faq-item[data-open="false"] .faq-a { display: none; }
 .hvx-dl-checks span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
 .hvx-dl-checks i { font-style: normal; color: var(--fg); font-family: var(--mono); font-size: 9px; }
 .hvx-dl-os { max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
+
+
+/* ============================================================
+   Landing hero visuals v3: app icon (icon-only hero visual)
+   ============================================================ */
+.hv-icon-visual .hv-icon-wrap { position: absolute; inset: 0; display: grid; place-items: center; }
+.hv-icon-glow { position: absolute; width: 420px; height: 420px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, color-mix(in oklab, var(--fg) 15%, transparent) 0%, transparent 62%);
+  filter: blur(6px); opacity: 0.85; }
+.hv-icon-ring { position: absolute; width: 330px; height: 330px; border-radius: 50%; border: 1px solid var(--line);
+  pointer-events: none; opacity: 0.85; }
+.hv-icon-ring::before { content: ""; position: absolute; inset: -34px; border-radius: 50%;
+  border: 1px dashed color-mix(in oklab, var(--fg) 13%, transparent); }
+.hv-icon-img { position: relative; width: 216px; height: 216px; object-fit: contain; border-radius: 48px;
+  filter: drop-shadow(0 30px 60px color-mix(in oklab, var(--fg) 28%, transparent)) drop-shadow(0 10px 22px rgba(0, 0, 0, 0.28)); }
+:root[data-theme="dark"] .hv-icon-img { filter: drop-shadow(0 34px 70px rgba(0, 0, 0, 0.85)) drop-shadow(0 10px 24px rgba(0, 0, 0, 0.55)); }
+:root[data-theme="dark"] .hv-icon-glow { background: radial-gradient(circle, rgba(255, 255, 255, 0.13) 0%, transparent 62%); }
+@media (max-width: 1079px) {
+  .hv-icon-img { width: 184px; height: 184px; border-radius: 42px; }
+  .hv-icon-ring { width: 286px; height: 286px; }
+  .hv-icon-glow { width: 340px; height: 340px; }
+}
